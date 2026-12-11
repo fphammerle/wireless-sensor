@@ -26,7 +26,7 @@ async def _print_measurements(sensor: wireless_sensor.FT017TH) -> None:
     async for measurement in sensor.receive(timeout_seconds=60 * 60):
         print(
             f"{measurement.decoding_timestamp:%Y-%m-%dT%H:%M:%S%z}"
-            f"\t{measurement.temperature_degrees_celsius:.01f}°C"
+            f"\t{measurement.temperature_degrees_celsius:z.01f}°C"
             f"\t{(measurement.relative_humidity * 100):.01f}%"
         )
 

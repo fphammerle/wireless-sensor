@@ -48,6 +48,11 @@ async def _receive_mock(
         temperature_degrees_celsius=21.1234,
         relative_humidity=0.61234,
     )
+    yield wireless_sensor.Measurement(
+        decoding_timestamp=datetime.datetime(2020, 12, 7, 10, 2, 32),
+        temperature_degrees_celsius=23040 / 576.077364 - 40,  # -0.005°C
+        relative_humidity=0.6,
+    )
 
 
 @pytest.mark.parametrize(
@@ -83,5 +88,6 @@ def test__receive(capsys, argv, root_log_level, unlock_spi_device, gdo0_gpio_lin
         "2020-12-07T10:00:00\t24.1°C\t51.2%\n"
         "2020-12-07T10:00:50\t22.4°C\t55.1%\n"
         "2020-12-07T10:01:41\t21.1°C\t61.2%\n"
+        "2020-12-07T10:02:32\t0.0°C\t60.0%\n"
         "timeout\n"
     )
