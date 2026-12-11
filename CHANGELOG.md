@@ -6,7 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
-- declare compatibility with `python3.12`, `python3.13` & `python3.14`
+- declare compatibility with `python3.12`, `python3.13`, `python3.14` &
+  `python3.15`
 
 ### Fixed
 - command `wireless-sensor-receive`: print `0.0°C` instead of `-0.0°C`
