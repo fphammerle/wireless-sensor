@@ -9,6 +9,12 @@
 - When writing or updating `AGENTS.md`, only add information that isn't already obvious from the
   repository itself (e.g. Git LFS tracking is visible in `.gitattributes` and marked on GitHub).
 
+## Staging changes
+
+- Stage files explicitly by path — never `git add -A` / `git add .`. Running the CI steps locally
+  (`pipenv install`) generates `wireless_sensor.egg-info/`, which is not in `.gitignore` and was
+  once committed by accident this way. Check `git status` / the PR's file list before pushing.
+
 ## Commit messages
 
 - Attribution line: `Co-Authored-By: Claude <model name> <noreply@anthropic.com>` — always include the model name,
