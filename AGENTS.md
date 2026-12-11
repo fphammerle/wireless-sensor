@@ -88,7 +88,7 @@
 
 ## Supported Python versions
 
-- Currently only `python3.11` is tested and declared (although `python_requires`
+- Currently `python3.11` and `python3.12` are tested and declared (although `python_requires`
   has no upper bound). Don't declare compatibility with a newer version without adding it to the
   CI matrix and getting it green.
 - Keep the `tests` matrix in `.github/workflows/python.yml`, the `Programming Language :: Python :: 3.X`

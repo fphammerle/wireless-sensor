@@ -56,6 +56,7 @@ setuptools.setup(
         "Operating System :: POSIX :: Linux",
         # .github/workflows/python.yml
         "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
         "Topic :: Home Automation",
         "Topic :: Utilities",
     ],
