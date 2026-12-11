@@ -5,8 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Fixed
+- command `wireless-sensor-receive`: print `0.0°C` instead of `-0.0°C`
+  for temperatures in (-0.05°C, 0°C)
+
 ### Removed
-- compatibility with `python3.9`
+- compatibility with `python3.9` & `python3.10`
 
 ## [1.0.0] - 2024-11-22
 ### Added

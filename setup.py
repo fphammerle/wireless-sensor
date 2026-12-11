@@ -55,7 +55,6 @@ setuptools.setup(
         "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
         "Operating System :: POSIX :: Linux",
         # .github/workflows/python.yml
-        "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Topic :: Home Automation",
         "Topic :: Utilities",
@@ -64,7 +63,8 @@ setuptools.setup(
         "console_scripts": ["wireless-sensor-receive = wireless_sensor._cli:_receive"]
     },
     # >=3.10 union types as X | Y (PEP604)
-    python_requires=">=3.10",
+    # >=3.11 format specifier z (PEP682)
+    python_requires=">=3.11",
     install_requires=[
         # >=1.17.0 for numpy.packbits's bitorder arg
         # https://docs.scipy.org/doc/numpy-1.16.0/reference/generated/numpy.packbits.html?highlight=packbits#numpy.packbits
